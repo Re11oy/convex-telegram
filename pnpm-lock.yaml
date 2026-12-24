@@ -184,7 +184,7 @@ importers:
     devDependencies:
       '@convex-dev/eslint-plugin':
         specifier: 5.0.1
-        version: 5.0.1(convex@1.49.0(react@19.3.1))(eslint@10.15.0)
+        version: 5.0.1(convex@1.51.2(react@19.3.1))(eslint@10.15.0)
       '@edge-runtime/vm':
         specifier: 5.0.0
         version: 5.0.0
@@ -207,11 +207,11 @@ importers:
         specifier: 3.0.0
         version: 3.0.0
       convex:
-        specifier: 1.49.0
-        version: 1.49.0(react@19.3.1)
+        specifier: 1.51.2
+        version: 1.51.2(react@19.3.1)
       convex-test:
         specifier: 0.0.73
-        version: 0.0.73(convex@1.49.0(react@19.3.1))
+        version: 0.0.73(convex@1.51.2(react@19.3.1))
       esbuild:
         specifier: 0.28.2
         version: 0.28.2
@@ -1126,8 +1126,8 @@ packages:
     peerDependencies:
       convex: ^1.46.0
 
-  convex@1.49.0:
-    resolution: {integrity: sha512-mkr9oXF8/arkCI1kvYyGytWd62oVXNABh4uwLeI4UQVN6Zuudm4DlmSzNUJKF63djk6f/uUXC+6ffuVSkPLvzA==}
+  convex@1.51.2:
+    resolution: {integrity: sha512-FHTW+yxQ8NLTMmEup04gx1tQ+RXizHGmXETTT4w5zSAbrYixBIb3mw7rEFokTQSE/xp9JJbzNjJaAisGC9oxNw==}
     engines: {node: '>=22.0.0', npm: '>=7.0.0'}
     hasBin: true
     peerDependencies:
@@ -1819,8 +1819,8 @@ packages:
     resolution: {integrity: sha512-QC1/iN/2/RPVJ5jYK8BGttj5z83LmSKmvbvrXPNCLZSEb32KKVDJDl/MOt2N01qU2H/FkzEa9PKto1BqDjtd7Q==}
     engines: {node: '>=6'}
 
-  ws@8.21.0:
-    resolution: {integrity: sha512-Vsp28b7DRcimFQvrqu2Wek3z1iYxDCWqHYB8Qsnk/S4RfaCQzPGPyBNuVjJV3cd6UiKtUtp6sNM77gWvzcCH+g==}
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -1970,12 +1970,12 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@convex-dev/eslint-plugin@5.0.1(convex@1.49.0(react@19.3.1))(eslint@10.15.0)':
+  '@convex-dev/eslint-plugin@5.0.1(convex@1.51.2(react@19.3.1))(eslint@10.15.0)':
     dependencies:
       '@typescript-eslint/parser': 8.58.2(eslint@10.15.0)(typescript@5.9.3)
       '@typescript-eslint/types': 8.58.2
       '@typescript-eslint/utils': 8.58.2(eslint@10.15.0)(typescript@5.9.3)
-      convex: 1.49.0(react@19.3.1)
+      convex: 1.51.2(react@19.3.1)
       typescript: 5.9.3
     transitivePeerDependencies:
       - eslint
@@ -2602,15 +2602,15 @@ snapshots:
 
   convert-source-map@2.0.0: {}
 
-  convex-test@0.0.73(convex@1.49.0(react@19.3.1)):
+  convex-test@0.0.73(convex@1.51.2(react@19.3.1)):
     dependencies:
-      convex: 1.49.0(react@19.3.1)
+      convex: 1.51.2(react@19.3.1)
 
-  convex@1.49.0(react@19.3.1):
+  convex@1.51.2(react@19.3.1):
     dependencies:
       esbuild: 0.27.0
       prettier: 3.10.1
-      ws: 8.21.0
+      ws: 8.23.1
     optionalDependencies:
       react: 19.3.1
     transitivePeerDependencies:
@@ -3210,7 +3210,7 @@ snapshots:
       string-width: 3.1.0
       strip-ansi: 5.2.0
 
-  ws@8.21.0: {}
+  ws@8.23.1: {}
 
   y18n@4.0.3: {}
 
