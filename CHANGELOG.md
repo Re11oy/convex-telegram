@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/Re11oy/convex-telegram/compare/v0.1.2...v0.1.3) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @gramio/types to ^10.5.0 ([#55](https://github.com/Re11oy/convex-telegram/issues/55)) ([bcc679f](https://github.com/Re11oy/convex-telegram/commit/bcc679f0081b91bb3c902ff892a361cd8acca163))
+
 ## [0.1.2](https://github.com/Re11oy/convex-telegram/compare/v0.1.1...v0.1.2) (2026-09-30)
 
 
